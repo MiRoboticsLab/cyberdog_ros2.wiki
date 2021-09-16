@@ -9,7 +9,9 @@
   3. config文件
   - /etc/mi/mi_config
 
-## 更改项目
+## 修改为本地Loop
+
+> 本模式会导致消息只在本地回环，同一局域网内的其他设备将接收不到消息。
 
   1. service文件：
   - 添加ROS_LOCALHOST_ONLY=1环境变量，使ROS消息本地化
@@ -83,7 +85,9 @@ export ROS_LOCALHOST_ONLY=1
 export CYCLONEDDS_URI=file:///etc/systemd/system/cyclonedds.xml
 ```
 
-## 快捷恢复默认网络配置
+## 修改为多播模式
+
+> 本模式是默认模式，同局域网内的节点可以互相发现和收发消息。
 
 ***注意：恢复后切换网络环境可能出现UDP消息传输失败的情况***
 
