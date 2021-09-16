@@ -97,4 +97,4 @@ export CYCLONEDDS_URI=file:///etc/systemd/system/cyclonedds.xml
 
 ## 多播设置参考
 
-请参照官方配置文档，按需配置cyclonedds.xml
+请参照[官方配置文档](https://github.com/eclipse-cyclonedds/cyclonedds/blob/master/docs/manual/config.rst)，按需配置cyclonedds.xml
