@@ -1,4 +1,4 @@
-**涉及配置文件**
+## 涉及配置文件
 
   1. 开机启动service文件：
   - /etc/systemd/system/bluetooth_ros2.service
@@ -9,7 +9,7 @@
   3. config文件
   - /etc/mi/mi_config
 
-**更改项目**
+## 更改项目
 
   1. service文件：
   - 添加ROS_LOCALHOST_ONLY=1环境变量，使ROS消息本地化
@@ -83,7 +83,7 @@ export ROS_LOCALHOST_ONLY=1
 export CYCLONEDDS_URI=file:///etc/systemd/system/cyclonedds.xml
 ```
 
-**快捷恢复默认网络配置**
+## 快捷恢复默认网络配置
 
 ***注意：恢复后切换网络环境可能出现UDP消息传输失败的情况***
 
@@ -91,6 +91,6 @@ export CYCLONEDDS_URI=file:///etc/systemd/system/cyclonedds.xml
   - ROS_LOCALHOST_ONLY=1
   - CYCLONEDDS_URI=file:///etc/systemd/system/cyclonedds.xml
 
-**多播设置**
+## 多播设置参考
 
 请参照官方配置文档，按需配置cyclonedds.xml
