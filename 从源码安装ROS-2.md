@@ -111,7 +111,6 @@ sudo apt update && sudo apt install -y \
   libmpg123-dev \
   libv4l-dev \
   libssl-dev
-  
 ```
 
 *特别地，ROS2依赖gtest静态链接文件，如果本地没有通过源码编译并安装过gtest，需要手动安装，参考方法：*
@@ -131,7 +130,6 @@ sudo *.a /usr/lib
 - 安装python依赖
 
 ```python
-//install some pip packages needed for testing
   python3 -m pip install -U \
   argcomplete \
   flake8 \
@@ -217,7 +215,7 @@ make -j4
 sudo make install
 ```
 
-#### 4. 下载ROS2源码
+#### 4. 下载ROS 2源码
 
 ```sh
 git clone https://github.com/MiRoboticsLab/cyberdog_ros2.git
@@ -230,12 +228,12 @@ vcs import src < extend.repos
 ```
 
 目前我们提供的是根据ROS社区的功能包整合的两个repos文件，分别是：
-- mini.repos : **必须项。**机载最小包，包含基本的通讯和接口定义，以及关键依赖。
-- extend.repos : **可选项。**适用于与mini.repos结合，在PC上使用，附带可视化和点云处理等组件
+- mini.repos : 必须项。机载最小包，包含基本的通讯和接口定义，以及关键依赖。
+- extend.repos : 可选项。适用于与mini.repos结合，在PC上使用，附带可视化和点云处理等组件
 
 
 
-#### 5.编译ROS2
+#### 5.编译ROS 2
 
 ##### ROS2环境预处理
 
