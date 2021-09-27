@@ -1,6 +1,6 @@
-[中文版](#中文版) | [English](#English)
+[中文](#中文) | [English](#English)
 
-### 中文版
+### 中文
 
 本文旨在介绍源码编译ROS 2及相关依赖，平台为Debian/Ubuntu系发行版系统；目前的版本是Galactic Geochelone。
 
