@@ -235,7 +235,12 @@ vcs import src < extend.repos
 - mini.repos : 必须项。机载最小包，包含基本的通讯和接口定义，以及关键依赖。
 - extend.repos : 可选项。适用于与mini.repos结合，在PC上使用，附带可视化和点云处理等组件
 
+如果在大陆地区没有良好的下载速度，可以在import`之前`和`之后`，输入两次下述指令。分别修改repos文件和项目内的链接。
 
+```
+sed -i "s/github.com/hub.fastgit.org/g" `grep github.com -rl * .*`
+sed -i "s/raw.githubusercontent.com/raw.fastgit.org/g" `grep raw.githubusercontent.com -rl * .*`
+```
 
 #### 5.编译ROS 2
 
