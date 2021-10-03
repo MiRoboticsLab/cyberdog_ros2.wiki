@@ -255,7 +255,6 @@ export ROS_VERSION=2
 ```sh
 sudo mkdir -p /opt/ros2/galactic
 sudo chown $USERNAME /opt/ros2/galactic
-cd ~/athena_repos/ros2_fork
 colcon build --merge-install --install-base /opt/ros2/galactic --parallel-workers 20
 ```
 期间若发生`warning`，忽略即可。
@@ -543,7 +542,6 @@ export ROS_VERSION=2
 ```sh
 sudo mkdir -p /opt/ros2/galactic
 sudo chown $USERNAME /opt/ros2/galactic
-cd ~/athena_repos/ros2_fork
 colcon build --merge-install --install-base /opt/ros2/galactic --parallel-workers 20
 ```
 If a 'warning' occurs, you can just ignore it, which means it usually needs to be run twice.
